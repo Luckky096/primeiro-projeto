@@ -13,7 +13,7 @@ media = (nota1+nota2)/2
 print(f"Aluno: {nome}")
 print(f"Média: {media:.2f}")
 
-if media >=6:
+if media >=7:
     print("Aprovado")
 else:
     print("Reprovado")
